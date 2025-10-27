@@ -1,0 +1,30 @@
+{
+  "cli": {
+    "version": ">= 10.2.2",
+    "appVersionSource": "remote",
+    "promptToConfigurePushNotifications": false
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "thomasfgibbons@hotmail.co.uk",
+        "ascAppId": "6680194465",
+        "appleTeamId": "99Z4PSL4P2",
+        "appName": "AirifyTech",
+        "bundleIdentifier": "com.AirifyTech.Airify"
+      }
+    }
+  }
+}
